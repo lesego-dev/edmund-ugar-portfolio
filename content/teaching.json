@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "title": "Artificial Intelligence Ethics, Policy & Regulation",
+      "institution": "University of Johannesburg",
+      "level": "Master's Students",
+      "description": "Designed and delivered postgraduate teaching in Artificial Intelligence Ethics, Policy and Regulation, while supervising tutors, assessing coursework and mentoring students."
+    },
+    {
+      "title": "Phenomenology & Continental Philosophy",
+      "institution": "North-West University",
+      "level": "Second-Year Philosophy",
+      "description": "Responsible for course design, lectures, student assessments, tutorial management and academic consultations."
+    },
+    {
+      "title": "Introduction to Philosophy of Science & Medicine",
+      "institution": "University of Pretoria",
+      "level": "First-Year Medical & Health Sciences",
+      "description": "Delivered lectures introducing philosophical foundations of science and medicine, with emphasis on ethics and critical thinking."
+    },
+    {
+      "title": "Research Supervisor",
+      "institution": "MANCOSA",
+      "level": "Postgraduate Diploma in Artificial Intelligence",
+      "description": "Supervises postgraduate AI research projects, providing academic guidance, research methodology support and dissertation supervision."
+    },
+    {
+      "title": "Guest Lectures",
+      "institution": "University of the Witwatersrand; University of Johannesburg",
+      "level": "",
+      "description": "Topics: AI Ethics, Structural Bias, African Relational Ethics, Machine Learning, Philosophy of Technology."
+    }
+  ]
+}
