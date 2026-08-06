@@ -113,6 +113,25 @@
     return card;
   }
 
+  function teachingCard(item) {
+    var card = el("div", { className: "portfolio-item" });
+
+    var h3 = el("h3");
+    h3.textContent = item.title || "";
+    card.appendChild(h3);
+
+    if (item.institution) card.appendChild(label("Institution", item.institution));
+    if (item.level) card.appendChild(label("Level", item.level));
+
+    if (item.description) {
+      var p = el("p");
+      p.textContent = item.description;
+      card.appendChild(p);
+    }
+
+    return card;
+  }
+
   function renderInto(containerId, items, cardFn, emptyMessage) {
     var container = document.getElementById(containerId);
     if (!container) return;
@@ -205,6 +224,80 @@
       .catch(function (err) { console.error("Could not load publications:", err); });
   }
 
+  function loadTeaching() {
+    var container = document.getElementById("teaching-list");
+    if (!container) return;
+
+    fetch("content/teaching.json")
+      .then(function (res) { return res.json(); })
+      .then(function (data) {
+        renderInto("teaching-list", data.items || [], teachingCard, "No teaching entries to show yet.");
+      })
+      .catch(function (err) { console.error("Could not load teaching entries:", err); });
+  }
+
+  function loadAbout() {
+    var hasAboutContainers =
+      document.getElementById("about-bio") ||
+      document.getElementById("about-research-interests") ||
+      document.getElementById("about-current-roles") ||
+      document.getElementById("about-education");
+    if (!hasAboutContainers) return;
+
+    fetch("content/about.json")
+      .then(function (res) { return res.json(); })
+      .then(function (data) {
+        var bioContainer = document.getElementById("about-bio");
+        if (bioContainer) {
+          bioContainer.innerHTML = "";
+          if (data.bio) {
+            var bioP = el("p");
+            bioP.textContent = data.bio;
+            bioContainer.appendChild(bioP);
+          }
+          if (data.doctoral_research) {
+            var docP = el("p");
+            docP.textContent = data.doctoral_research;
+            bioContainer.appendChild(docP);
+          }
+        }
+
+        var interestsList = document.getElementById("about-research-interests");
+        if (interestsList) {
+          interestsList.innerHTML = "";
+          (data.research_interests || []).forEach(function (interest) {
+            var li = el("li");
+            li.textContent = interest;
+            interestsList.appendChild(li);
+          });
+        }
+
+        var rolesList = document.getElementById("about-current-roles");
+        if (rolesList) {
+          rolesList.innerHTML = "";
+          (data.current_roles || []).forEach(function (role) {
+            var li = el("li");
+            li.textContent = (role.title || "") + " — " + (role.institution || "");
+            rolesList.appendChild(li);
+          });
+        }
+
+        var eduList = document.getElementById("about-education");
+        if (eduList) {
+          eduList.innerHTML = "";
+          (data.education || []).forEach(function (edu) {
+            var li = el("li");
+            var text = edu.degree || "";
+            if (edu.institution) text += " — " + edu.institution;
+            if (edu.year) text += " (" + edu.year + ")";
+            li.textContent = text;
+            eduList.appendChild(li);
+          });
+        }
+      })
+      .catch(function (err) { console.error("Could not load about content:", err); });
+  }
+
   function updateCvLinks() {
     var links = document.querySelectorAll("a.cv-link");
     if (!links.length) return;
@@ -223,6 +316,8 @@
   document.addEventListener("DOMContentLoaded", function () {
     loadEventsAndMedia();
     loadPublications();
+    loadTeaching();
+    loadAbout();
     updateCvLinks();
   });
 })();
