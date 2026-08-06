@@ -1,0 +1,54 @@
+{
+  "bio": "Dr Edmund Terem Ugar is a researcher and policy analyst specialising in artificial intelligence (AI) policy, ethics, governance and regulation within the education and public health sectors in Africa. His work is situated at the intersection of technology, public policy and human development, with particular interests in education systems, AI literacy and responsible artificial intelligence across Africa.",
+  "doctoral_research": "He obtained his PhD in Philosophy from the University of Johannesburg. His doctoral research, \"Mitigating Discrimination and Exploitation in Medical Machine Learning Technologies: African Philosophical Tools to the Rescue,\" examined ethical approaches to addressing discrimination and exploitation in healthcare machine learning technologies. Dr Ugar has experience in research, higher education, policy analysis and academic supervision. His work includes research collaborations, university teaching, postgraduate supervision and policy engagement in the fields of artificial intelligence, ethics and governance.",
+  "research_interests": [
+    "Applied Ethics",
+    "Artificial Intelligence Governance",
+    "Artificial Intelligence Policy & Regulation",
+    "Artificial Intelligence Ethics",
+    "Big Data",
+    "Generative Artificial Intelligence",
+    "Large Language Models",
+    "Robotics"
+  ],
+  "current_roles": [
+    {
+      "title": "Postdoctoral Researcher",
+      "institution": "School of Philosophy and Global Futures / AI Hub, North-West University"
+    },
+    {
+      "title": "Research Supervisor",
+      "institution": "Postgraduate Diploma in Artificial Intelligence, MANCOSA"
+    },
+    {
+      "title": "AI Ethics and Governance Fellow",
+      "institution": "Policy Innovation Centre, Abuja, Nigeria"
+    },
+    {
+      "title": "Africa AI Policy Fellow",
+      "institution": "Lawyers Hub & AI Policy Lab"
+    }
+  ],
+  "education": [
+    {
+      "degree": "PhD in Philosophy",
+      "institution": "University of Johannesburg",
+      "year": "2025"
+    },
+    {
+      "degree": "MA in Philosophy (With Distinction)",
+      "institution": "University of Johannesburg",
+      "year": "2022"
+    },
+    {
+      "degree": "BA Honours in Philosophy (With Distinction)",
+      "institution": "University of Johannesburg",
+      "year": "2020"
+    },
+    {
+      "degree": "BA in Philosophy",
+      "institution": "St. Joseph's Theological Institute",
+      "year": "2019"
+    }
+  ]
+}
