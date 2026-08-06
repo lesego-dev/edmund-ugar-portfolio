@@ -133,3 +133,75 @@ content:
         label: CV File (PDF)
         type: file
         description: Upload a new CV to replace the current one — the "View CV" links on the site will update automatically.
+
+  - name: teaching
+    label: "🎓 Teaching & Supervision"
+    type: file
+    path: content/teaching.json
+    format: json
+    fields:
+      - name: items
+        label: Teaching Entries
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: Course / Role Title
+            type: string
+            description: e.g. "Artificial Intelligence Ethics, Policy & Regulation" or "Research Supervisor"
+          - name: institution
+            label: Institution
+            type: string
+          - name: level
+            label: Level / Programme
+            type: string
+            required: false
+            description: e.g. "Master's Students" or "Postgraduate Diploma in Artificial Intelligence"
+          - name: description
+            label: Description
+            type: text
+            required: false
+
+  - name: about
+    label: "👤 About Page"
+    type: file
+    path: content/about.json
+    format: json
+    fields:
+      - name: bio
+        label: Biography
+        type: text
+      - name: doctoral_research
+        label: Doctoral Research Blurb
+        type: text
+        required: false
+        description: The paragraph describing the PhD thesis title and focus
+      - name: research_interests
+        label: Research Interests
+        type: string
+        list: true
+      - name: current_roles
+        label: Current Roles
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: Role Title
+            type: string
+          - name: institution
+            label: Institution
+            type: string
+      - name: education
+        label: Education
+        type: object
+        list: true
+        fields:
+          - name: degree
+            label: Degree
+            type: string
+          - name: institution
+            label: Institution
+            type: string
+          - name: year
+            label: Year
+            type: string
